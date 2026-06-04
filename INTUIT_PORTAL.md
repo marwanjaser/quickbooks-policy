@@ -1,13 +1,13 @@
 # Intuit Developer Portal — Booky URLs
 
-Replace **`YOUR_GITHUB_USERNAME`** everywhere below after GitHub Pages is live.
+GitHub Pages base: [marwanjaser.github.io/quickbooks-policy/](https://marwanjaser.github.io/quickbooks-policy/)
 
 ## App information
 
 | Field | Enter this |
 |-------|------------|
 | **App name** | Booky (or AccApp — match your Intuit app) |
-| **Host domain** | `YOUR_GITHUB_USERNAME.github.io` |
+| **Host domain** | `marwanjaser.github.io` |
 
 No `https://` for host domain.
 
@@ -15,16 +15,16 @@ No `https://` for host domain.
 
 | Field | URL |
 |-------|-----|
-| Privacy policy | `https://YOUR_GITHUB_USERNAME.github.io/quickbooks-policy/privacy.html` |
-| Terms of service / EULA | `https://YOUR_GITHUB_USERNAME.github.io/quickbooks-policy/terms.html` |
+| Privacy policy | `https://marwanjaser.github.io/quickbooks-policy/privacy.html` |
+| Terms of service / EULA | `https://marwanjaser.github.io/quickbooks-policy/terms.html` |
 
 ## OAuth / user journey URLs (include `https://`)
 
 | Field | URL |
 |-------|-----|
-| **Launch URL** | `https://YOUR_GITHUB_USERNAME.github.io/quickbooks-policy/launch.html` |
-| **Disconnect URL** | `https://YOUR_GITHUB_USERNAME.github.io/quickbooks-policy/disconnect.html` |
-| **Connect / Reconnect URL** | `https://YOUR_GITHUB_USERNAME.github.io/quickbooks-policy/connect.html` |
+| **Launch URL** | `https://marwanjaser.github.io/quickbooks-policy/launch.html` |
+| **Disconnect URL** | `https://marwanjaser.github.io/quickbooks-policy/disconnect.html` |
+| **Connect / Reconnect URL** | `https://marwanjaser.github.io/quickbooks-policy/connect.html` |
 
 ### What each page is for
 
