@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>QuickBooks Connected — Booky</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>QuickBooks connected</h1>
+    <p class="status-ok">Authorization completed successfully.</p>
+
+    <p>
+      Your QuickBooks Online company is now linked to Booky. You can close this
+      browser window and return to the Booky application on your computer.
+    </p>
+
+    <h2>Next steps</h2>
+    <ul>
+      <li>Confirm credentials are saved in 1Password (<code>refresh_token</code>, <code>realm_id</code>)</li>
+      <li>Run <code>make qbo-ping</code> to verify API access</li>
+      <li>Run <code>make qbo-accounts</code> to list your bank and card accounts</li>
+    </ul>
+
+    <p class="muted">
+      If you did not intend to connect, disconnect the app from your Intuit Developer
+      dashboard or QuickBooks connected apps settings.
+    </p>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="connect.html">Connect</a>
+      <a href="disconnect.html">Disconnect info</a>
+    </nav>
+  </main>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Connect QuickBooks — Booky</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>Connect or reconnect QuickBooks</h1>
+    <p class="muted">For the business owner only — internal use.</p>
+
+    <p>
+      Booky connects to QuickBooks Online using Intuit OAuth 2.0. Authorization
+      is performed on the owner's computer; this page explains the process and
+      confirms the app identity for Intuit's app listing.
+    </p>
+
+    <h2>How to connect</h2>
+    <ol>
+      <li>On your Mac, open the Booky project and ensure 1Password CLI is signed in.</li>
+      <li>Complete OAuth authorization with Intuit (Production keys, your live company).</li>
+      <li>Store <code>refresh_token</code> and <code>realm_id</code> in your 1Password vault.</li>
+      <li>Verify with: <code>make qbo-ping</code></li>
+    </ol>
+
+    <p>
+      After Intuit redirects you successfully, you will land on the
+      <a href="launch.html">Launch</a> page. If you disconnect the app in QuickBooks,
+      see <a href="disconnect.html">Disconnect</a>.
+    </p>
+
+    <h2>Scope</h2>
+    <p>
+      The app requests <code>com.intuit.quickbooks.accounting</code> only — read/write
+      access to accounting data for receipt automation. No Payments or identity scopes.
+    </p>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="launch.html">Launch</a>
+    </nav>
+  </main>
+</body>
+</html>
